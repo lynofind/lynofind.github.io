@@ -27,3 +27,5 @@ footer{margin-top:56px;color:var(--muted);font-size:13px}
 .free{color:var(--muted);font-size:14px;margin:0 0 8px}
 .shots{display:flex;gap:12px;overflow-x:auto;padding:8px 0 12px;margin:20px 0;scroll-snap-type:x mandatory}
 .shots img{flex:0 0 auto;width:min(46%,220px);height:auto;border-radius:16px;border:1px solid var(--line);scroll-snap-align:start}
+
+.pro{display:inline-block;font-size:12px;font-weight:700;padding:1px 7px;border-radius:6px;background:#efe7ff;color:#5b3fc4;vertical-align:middle}
